@@ -1,0 +1,110 @@
+{
+  "blogs": [
+    {
+      "id": "1",
+      "title": "Fashion Basics",
+      "description": "Fashion is in the confidence.",
+      "category": "Fashion",
+      "author": "Ziya",
+      "date": "2026-05-23",
+      "imageUrl": "https://i.pinimg.com/736x/23/6f/08/236f08df60e6864e227655e63ec4ff66.jpg",
+      "userId": 1
+    },
+    {
+      "id": "2",
+      "title": "Beauty Tips",
+      "description": "Useful Beauty tricks.",
+      "category": "Beauty",
+      "author": "Aliza",
+      "date": "2026-05-24",
+      "imageUrl": "https://i.pinimg.com/736x/2e/6b/94/2e6b94f773338f0828d144bc15540bfd.jpg",
+      "userId": 2
+    },
+    {
+      "id": "3",
+      "title": "Model Tips",
+      "description": " Model Runway.",
+      "category": "Model",
+      "author": "Ziya",
+      "date": "2026-05-25",
+      "imageUrl": "https://i.pinimg.com/1200x/4a/cc/80/4acc807751479b68eb0aa4c01967a66a.jpg",
+      "userId": 3
+    },
+    {
+      "id": "4",
+      "title": "Brand Fashion",
+      "description": "Art of piece is Brand.",
+      "category": "Brand",
+      "author": "Nysa",
+      "date": "2026-05-26",
+      "imageUrl": "https://i.pinimg.com/736x/bf/7e/90/bf7e90531522b19c2d6a45bfa4d39e7c.jpg",
+      "userId": 4
+    },
+    {
+      "id": "5",
+      "title": "Other Brands",
+      "description": "Other Brands For Fashion",
+      "category": "Other",
+      "author": "Zara",
+      "date": "2026-05-27",
+      "imageUrl": "https://i.pinimg.com/736x/ab/20/96/ab2096b6d921a6d1e14ad6a29ad438fa.jpg",
+      "userId": 5
+    },
+    {
+      "id": "6",
+      "title": "Fashion Basics",
+      "description": "Fashion is in the confidence.",
+      "category": "Fashion",
+      "author": "Zoya",
+      "date": "2026-05-28",
+      "imageUrl": "https://i.pinimg.com/736x/bc/79/2e/bc792e8eb39bcb398cd17fa163e7f190.jpg",
+      "userId": 6
+    },
+    {
+      "id": "7",
+      "title": "Brand Fashion",
+      "description": "Art of piece is Brand.",
+      "category": "Brand",
+      "author": "Inara",
+      "date": "2026-05-29",
+      "imageUrl": "https://i.pinimg.com/736x/d8/70/23/d87023f3b09af3223223e99eb8e7b3f3.jpg",
+      "userId": 7
+    },
+    {
+      "id": "8",
+      "title": "Makeup Look",
+      "description": "Glamorous Makeup Tips",
+      "category": "Makeup",
+      "author": "Rubab",
+      "date": "2026-05-30",
+      "imageUrl": "https://i.pinimg.com/736x/85/e1/86/85e1863a65f1e47037578a0005f4526c.jpg",
+      "userId": 8
+    },
+    {
+      "title": "Beauty Tips",
+      "description": "Beauty Influencer Tips",
+      "category": "Beauty",
+      "author": "Ziya Malkani",
+      "imageUrl": "https://i.pinimg.com/1200x/b6/87/2c/b6872cc81e8cda5c83fb18f4557bf885.jpg",
+      "date": "2026-05-31",
+      "userId": "PK6MTrueN6g",
+      "id": "uRc7dJ-ucH8"
+    }
+  ],
+  "users": [
+    {
+      "id": "1",
+      "name": "Admin",
+      "email": "admin@gmail.com",
+      "password": "123456",
+      "role": "admin"
+    },
+    {
+      "name": "Ziya Malkani",
+      "email": "ziyamalkani333@gmail.com",
+      "password": "1234",
+      "role": "user",
+      "id": "PK6MTrueN6g"
+    }
+  ]
+}
