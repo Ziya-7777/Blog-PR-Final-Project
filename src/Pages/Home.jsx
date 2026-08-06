@@ -30,8 +30,8 @@ const Home = () => {
 useEffect(() => {
   const fetchBlogs = async () => {
     try {
-      const res = await fetch("http://localhost:3000/blogs");
       const data = await getBlogs();
+      setBlogs(data);
       console.log(data[0]);
       setBlogs(data);
     } catch (error) {
